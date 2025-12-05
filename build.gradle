@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+}
+
+group 'ua.kpi.comsys'
+version '1.0-SNAPSHOT'
+
+sourceCompatibility = '17' // або версія твоєї JDK
+targetCompatibility = '17'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2' // для тестів
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+test {
+    useJUnit()
+}
